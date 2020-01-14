@@ -6,3 +6,7 @@ This file is used as a toolbox. You will be able to find every piece of informat
 - ## Normalization - 
 
 https://medium.com/@urvashilluniya/why-data-normalization-is-necessary-for-machine-learning-models-681b65a05029
+
+- ## Full project -
+
+https://github.com/vbordalo/Communities-Crime/blob/master/Crime_v1.ipynb
